@@ -1,0 +1,47 @@
+# --- Secrets and Environment Variables ---
+# This is the MOST IMPORTANT line. It prevents your secret API keys
+# from ever being uploaded to GitHub.
+.env
+.env.*
+
+# --- Virtual Environment ---
+# The virtual environment folder contains all installed libraries and can be
+# very large. It should be re-created by each developer, not tracked.
+.venv/
+venv/
+env/
+
+# --- Python Cache and Bytecode ---
+# These are temporary files that Python generates automatically.
+# They are not needed in version control.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- IDE and Editor Configuration ---
+# These folders contain your personal editor settings and should not
+# be shared with other collaborators.
+.vscode/
+.idea/
+*.swp
+
+# --- Testing Artifacts ---
+# Caches created by testing frameworks like pytest.
+.pytest_cache/
+.coverage
+
+# --- Build and Distribution ---
+# Folders created when building a Python package.
+build/
+dist/
+*.egg-info/
+
+# --- Log Files ---
+# Any log files your application might generate.
+*.log
+*.log.*
+
+# --- OS-specific files ---
+# Temporary files created by macOS and Windows.
+.DS_Store
+Thumbs.db
